@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Klokt — Ethical budgeting",
+    "description": "Klokt is ethical budgeting for Sweden: see how the companies you buy from perform on working conditions, climate impact, ownership and supply chain — with sources for every rating. Join the waitlist.",
+    "htmlLang": "en"
+  },
+  "lang": {
+    "navAria": "Language",
+    "sv": "Svenska",
+    "en": "English",
+    "switchToSv": "Switch to Swedish",
+    "switchToEn": "Switch to English"
+  },
+  "hero": {
+    "eyebrow": "Launching in Sweden",
+    "title": "Know what your money supports",
+    "lead": "Klokt is ethical budgeting — not just a carbon counter. Every company you buy from gets a rating on working conditions, climate impact, ownership and supply chain, each one linked to sources you can read yourself. And underneath it all: a budgeting app that actually works."
+  },
+  "signup": {
+    "title": "Get early access",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "consent": "I agree that Klokt stores my email address to contact me about the launch. Stored in the EU, used for nothing else, easy to unsubscribe.",
+    "submit": "Join the waitlist",
+    "submitting": "Joining…",
+    "errorEmail": "Please enter a valid email address.",
+    "errorConsent": "We need your consent to store your email address.",
+    "errorTaken": "That email address is already on the waitlist.",
+    "errorRateLimited": "Too many attempts. Please wait a minute and try again.",
+    "errorNetwork": "Could not reach the server. Please try again.",
+    "errorGeneric": "Something went wrong. Please try again."
+  },
+  "axes": {
+    "title": "Four axes. Every company. Every claim sourced.",
+    "lead": "A rating you are allowed to disagree with — because you can read where it comes from.",
+    "items": [
+      {
+        "title": "Working conditions",
+        "text": "Wages, union rights and labour conditions in the company's own operations and among its suppliers."
+      },
+      {
+        "title": "Climate impact",
+        "text": "Emissions, targets, and the gap between promises and reports."
+      },
+      {
+        "title": "Ownership",
+        "text": "Who ultimately owns and profits — ownership chains made visible."
+      },
+      {
+        "title": "Supply chain",
+        "text": "Traceability and responsibility beyond the final assembly line."
+      }
+    ]
+  },
+  "how": {
+    "title": "How it works",
+    "items": [
+      {
+        "title": "Connect your bank",
+        "text": "BankID, read-only access via a licensed open-banking provider. We never see your credentials."
+      },
+      {
+        "title": "Budget as usual",
+        "text": "Accounts, categories, budgets, subscriptions and goals — everything you expect from a budgeting app."
+      },
+      {
+        "title": "See the ethics layer",
+        "text": "Every purchase shows the company's rating with its sources. You decide what matters."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "GDPR first, by design",
+    "items": [
+      "Your data is stored in the EU, end to end.",
+      "Sensitive categories — union dues, donations, health — are detected on your device and never scored or stored.",
+      "We never sell data. The business model is a subscription, not surveillance."
+    ]
+  },
+  "paywall": {
+    "badge": "Founding offer",
+    "title": "Klokt Premium",
+    "lead": "The free tier covers budgeting. Premium is for those who want the full ethics layer:",
+    "price": "59 kr/month",
+    "priceNote": "Founding price — locked for as long as you keep the subscription. Cancel anytime.",
+    "benefits": [
+      "Ethics ratings for the companies you buy from, with sources",
+      "Monthly ethics summary across all four axes",
+      "Better-alternative suggestions where you actually shop",
+      "Early access to new features — and a vote on what gets built"
+    ],
+    "accept": "Yes — reserve 59 kr/month",
+    "decline": "No thanks, the waitlist is enough for me",
+    "processing": "One moment…",
+    "errorNetwork": "Could not reach the server, but your waitlist spot is safe."
+  },
+  "accepted": {
+    "title": "Thank you — that answer matters",
+    "text": "Some honesty from a small company: this was a price test, and you will not be charged. You just told us that 59 kr/month is a fair price for source-backed ethics ratings. When Klokt launches, you get the founding price and Premium free for three months."
+  },
+  "abandoned": {
+    "title": "You're on the waitlist",
+    "text": "No problem — early access is free and you'll hear from us before launch. If you change your mind about Premium, the founding offer will still be in your inbox."
+  },
+  "footer": {
+    "storage": "Your data stays in the EU.",
+    "rights": "© 2026 Klokt. All rights reserved."
+  }
+}
