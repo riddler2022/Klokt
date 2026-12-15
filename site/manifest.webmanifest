@@ -1,0 +1,19 @@
+{
+  "name": "Klokt",
+  "short_name": "Klokt",
+  "description": "Ethical budgeting",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#2f6f4f",
+  "lang": "sv",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

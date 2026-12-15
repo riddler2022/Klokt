@@ -1,0 +1,13 @@
+{
+  "name": "klokt-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Waitlist and fake-paywall event tracking for the Klokt Phase 0 landing page.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

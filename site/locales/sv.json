@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Klokt — Etisk privatekonomi",
+    "description": "Klokt är etisk privatekonomi för Sverige: se hur företagen du handlar hos står sig inom arbetsvillkor, klimatpåverkan, ägande och leveranskedja — med källor till varje omdöme. Gå med i väntelistan.",
+    "htmlLang": "sv"
+  },
+  "lang": {
+    "navAria": "Språk",
+    "sv": "Svenska",
+    "en": "English",
+    "switchToSv": "Byt till svenska",
+    "switchToEn": "Byt till engelska"
+  },
+  "hero": {
+    "eyebrow": "Lanseras i Sverige",
+    "title": "Vet vad dina pengar stödjer",
+    "lead": "Klokt är etisk privatekonomi — inte bara en klimaträknare. Varje företag du handlar hos får ett omdöme om arbetsvillkor, klimatpåverkan, ägande och leveranskedja, kopplat till källor du kan läsa själv. Och under alltihop: en privatekonomiapp som faktiskt fungerar."
+  },
+  "signup": {
+    "title": "Få tidig tillgång",
+    "emailLabel": "E-postadress",
+    "emailPlaceholder": "du@exempel.se",
+    "consent": "Jag godkänner att Klokt lagrar min e-postadress för att kontakta mig inför lanseringen. Lagras i EU, används till inget annat, lätt att avanmäla.",
+    "submit": "Gå med i väntelistan",
+    "submitting": "Registrerar…",
+    "errorEmail": "Ange en giltig e-postadress.",
+    "errorConsent": "Vi behöver ditt samtycke för att lagra din e-postadress.",
+    "errorTaken": "Den e-postadressen står redan i väntelistan.",
+    "errorRateLimited": "För många försök. Vänta en minut och försök igen.",
+    "errorNetwork": "Servern kunde inte nås. Försök igen.",
+    "errorGeneric": "Något gick fel. Försök igen."
+  },
+  "axes": {
+    "title": "Fyra dimensioner. Varje företag. Varje påstående med källa.",
+    "lead": "Ett omdöme du får vara oense om — för att du kan läsa var det kommer ifrån.",
+    "items": [
+      {
+        "title": "Arbetsvillkor",
+        "text": "Löner, fackliga rättigheter och arbetsvillkor i företagets egna verksamheter och hos dess leverantörer."
+      },
+      {
+        "title": "Klimatpåverkan",
+        "text": "Utsläpp, mål, och gapet mellan löften och redovisning."
+      },
+      {
+        "title": "Ägande",
+        "text": "Vem som äger och tjänar i slutänden — ägarkedjor gjorda synliga."
+      },
+      {
+        "title": "Leveranskedja",
+        "text": "Spårbarhet och ansvar långt bortom den sista monteringslinjen."
+      }
+    ]
+  },
+  "how": {
+    "title": "Så fungerar det",
+    "items": [
+      {
+        "title": "Koppla din bank",
+        "text": "BankID, läsåtkomst via en licensierad leverantör för öppen bank. Vi ser aldrig dina inloggningsuppgifter."
+      },
+      {
+        "title": "Budgeta som vanligt",
+        "text": "Konton, kategorier, budgetar, prenumerationer och mål — allt du förväntar dig av en privatekonomiapp."
+      },
+      {
+        "title": "Se etiklagret",
+        "text": "Varje köp visar företagets omdöme med sina källor. Du bestämmer vad som spelar roll."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "GDPR först, i grunden",
+    "items": [
+      "Dina data lagras i EU, hela vägen.",
+      "Känsliga kategorier — fackavgifter, donationer, hälsa — identifieras i din telefon och aldrig poängsätts eller lagras.",
+      "Vi säljer aldrig data. Affärsmodellen är en prenumeration, inte bevakning."
+    ]
+  },
+  "paywall": {
+    "badge": "Founding-erbjudande",
+    "title": "Klokt Premium",
+    "lead": "Det kostnadsfria täcker budgeteringen. Premium är för dig som vill ha hela etiklagret:",
+    "price": "59 kr/mån",
+    "priceNote": "Founding-pris — gäller så länge du behåller prenumerationen. Säg upp när som helst.",
+    "benefits": [
+      "Omdömen om företagen du handlar hos, med källor",
+      "Månatlig etiksammanfattning över alla fyra dimensioner",
+      "Förslag på bättre alternativ där du faktiskt handlar",
+      "Tidig tillgång till nya funktioner — och en röst om vad som byggs"
+    ],
+    "accept": "Ja — reservera 59 kr/mån",
+    "decline": "Nej tack, väntelistan räcker",
+    "processing": "Ett ögonblick…",
+    "errorNetwork": "Servern kunde inte nås, men din plats i väntelistan är säker."
+  },
+  "accepted": {
+    "title": "Tack — det svaret betyder något",
+    "text": "Ärligt talat, från ett litet företag: det här var ett pristest, och du kommer inte debiteras. Du sa just till oss att 59 kr/mån är ett rimligt pris för omdömen med källor. När Klokt lanseras får du founding-priset och Premium gratis i tre månader."
+  },
+  "abandoned": {
+    "title": "Du är med i väntelistan",
+    "text": "Inga problem — tidig tillgång är gratis och du hör från oss före lanseringen. Ångrar du dig om Premium finns founding-erbjudandet kvar i din inkorg."
+  },
+  "footer": {
+    "storage": "Dina data stannar i EU.",
+    "rights": "© 2026 Klokt. Alla rättigheter förbehållna."
+  }
+}
