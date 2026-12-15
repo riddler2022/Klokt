@@ -19,8 +19,10 @@ All personal data (waitlist emails, paywall events) must live in the EU.
    secret: the anon key is public by design and the policies above only allow
    INSERT — nobody anonymous can read emails or events. Bump `CACHE` in
    `site/sw.js` in the same commit whenever `config.js` changes.
-4. Merge to `main`, then GitHub → Settings → Pages → Source: **Deploy from a
-   branch** → `main` / `(root)`. The site goes live at
+4. Merge to `main`. Pages deploys automatically via
+   `.github/workflows/pages.yml` (it publishes `site/`). If Pages has never been
+   enabled for the repo, first go to Settings → Pages → Source: **GitHub
+   Actions**. The site goes live at
    `https://riddler2022.github.io/Klokt/` (custom domain optional later).
 5. Gate measurement — SQL Editor:
 
