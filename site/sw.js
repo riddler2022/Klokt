@@ -1,9 +1,10 @@
-const CACHE = "klokt-v1";
+const CACHE = "klokt-v2";
 const ASSETS = [
   "./",
   "./index.html",
   "./css/style.css",
   "./js/config.js",
+  "./js/backend.js",
   "./js/i18n.js",
   "./js/app.js",
   "./locales/en.json",

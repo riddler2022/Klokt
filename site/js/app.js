@@ -1,5 +1,3 @@
-const API = (window.KLOKT_CONFIG && window.KLOKT_CONFIG.API_BASE_URL ? window.KLOKT_CONFIG.API_BASE_URL : "").replace(/\/+$/, "");
-
 const state = {
   token: null,
   paywallShown: false,
@@ -10,31 +8,9 @@ const SIGNUP_ERROR_KEYS = {
   invalid_email: "signup.errorEmail",
   consent_required: "signup.errorConsent",
   duplicate: "signup.errorTaken",
-  rate_limited: "signup.errorRateLimited"
+  rate_limited: "signup.errorRateLimited",
+  network: "signup.errorNetwork"
 };
-
-function apiPath(path) {
-  return `${API}${path}`;
-}
-
-async function postJSON(path, body) {
-  const res = await fetch(apiPath(path), {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-    signal: AbortSignal.timeout(10000)
-  });
-  let data = {};
-  try {
-    data = await res.json();
-  } catch (err) {}
-  if (!res.ok) {
-    const error = new Error(data.error || `http_${res.status}`);
-    error.code = data.error || `http_${res.status}`;
-    throw error;
-  }
-  return data;
-}
 
 function showView(name) {
   ["hero", "paywall", "accepted", "abandoned"].forEach((view) => {
@@ -48,9 +24,16 @@ function showError(el, message) {
   el.hidden = false;
 }
 
+function errorMessage(err, genericKey) {
+  if (err && err.name === "BackendError" && SIGNUP_ERROR_KEYS[err.code]) {
+    return t(SIGNUP_ERROR_KEYS[err.code]);
+  }
+  return t(genericKey);
+}
+
 async function recordPaywallEvent(event) {
   try {
-    await postJSON("/api/paywall-event", { token: state.token, event, locale: I18n.locale });
+    await Backend.recordEvent(state.token, event, I18n.locale);
     return true;
   } catch (err) {
     return false;
@@ -65,7 +48,7 @@ async function handleSignup(event) {
   const submitBtn = document.getElementById("signup-submit");
   errorEl.hidden = true;
 
-  const email = document.getElementById("email").value.trim();
+  const email = document.getElementById("email").value.trim().toLowerCase();
   const consent = document.getElementById("consent").checked;
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
@@ -83,14 +66,14 @@ async function handleSignup(event) {
   submitBtn.textContent = t("signup.submitting");
 
   try {
-    const data = await postJSON("/api/waitlist", { email, consent, locale: I18n.locale });
+    const data = await Backend.signup(email, consent, I18n.locale);
     state.token = data.token;
     try {
       sessionStorage.setItem("klokt.token", state.token);
     } catch (err) {}
     showPaywall();
   } catch (err) {
-    showError(errorEl, t(SIGNUP_ERROR_KEYS[err.code] || (err.name === "TimeoutError" || err.name === "TypeError" ? "signup.errorNetwork" : "signup.errorGeneric")));
+    showError(errorEl, errorMessage(err, "signup.errorGeneric"));
   } finally {
     state.busy = false;
     submitBtn.disabled = false;

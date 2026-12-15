@@ -1,11 +1,65 @@
 # Deploying the Klokt Phase 0 landing page
 
+- `site/` — the static landing page (no build step). Serve as-is over HTTPS.
+- Data layer, choose one:
+  - **Supabase (free, EU region)** — no backend to run at all. The site writes
+    straight to Supabase's REST API; RLS is insert-only. See the next section.
+  - **`backend/`** — the self-hosted zero-dependency Node API (Options A/B below).
+
+All personal data (waitlist emails, paywall events) must live in the EU.
+
+## Free deployment: Supabase + GitHub Pages (€0)
+
+1. Create a Supabase project (free tier), region **Central EU (Frankfurt)** or
+   **North EU (Stockholm)** — the region is the data-residency choice, so pick EU.
+2. SQL Editor → paste `supabase/schema.sql` → Run. Creates `waitlist` +
+   `paywall_events` with insert-only RLS for the anon role.
+3. Project Settings → API: copy the **Project URL** and the anon `public` key
+   into `site/js/config.js` (`SUPABASE_URL`, `SUPABASE_ANON_KEY`). Neither is a
+   secret: the anon key is public by design and the policies above only allow
+   INSERT — nobody anonymous can read emails or events. Bump `CACHE` in
+   `site/sw.js` in the same commit whenever `config.js` changes.
+4. Merge to `main`, then GitHub → Settings → Pages → Source: **Deploy from a
+   branch** → `main` / `(root)`. The site goes live at
+   `https://riddler2022.github.io/Klokt/` (custom domain optional later).
+5. Gate measurement — SQL Editor:
+
+```sql
+with w as (select count(*) as signups from waitlist)
+select
+  w.signups,
+  count(*) filter (where event = 'shown')     as paywall_shown,
+  count(*) filter (where event = 'accepted')  as paywall_accepted,
+  count(*) filter (where event = 'abandoned') as paywall_abandoned,
+  round(
+    count(*) filter (where event = 'accepted')::numeric
+    / nullif(count(*) filter (where event in ('accepted', 'abandoned')), 0),
+    4
+  ) as acceptance_rate_of_decided
+from paywall_events, w;
+```
+
+Or download the `waitlist` table as CSV from the Table Editor for the interview
+outreach list.
+
+GDPR notes for this path:
+
+- All tables live in the chosen EU region; Supabase offers a DPA and a public
+  subprocessor list. Only email, locale, consent and timestamps are stored —
+  no IPs, no names. The consent checkbox on the page is the lawful basis.
+- Free-tier caveat: Supabase pauses a free project after about a week with zero
+  API traffic. The form would then error until you restore it in the dashboard
+  (one click). A weekly visit + test signup keeps it alive and doubles as a gate
+  metrics check.
+- No server-side rate limiting on this path. If bots start spamming, add a
+  Turnstile/hCaptcha check before submit.
+
+## Self-hosted EU options (Supabase alternative)
+
 Two pieces deploy separately:
 
 - `site/` — the static landing page (no build step). Serve as-is over HTTPS.
 - `backend/` — the waitlist + fake-paywall tracking API. Zero dependencies, Node ≥ 18.
-
-Both must run in the EU (data-residency decision, STATUS.md 2026-12-11).
 
 ## Option A (recommended): one EU VPS for everything
 
