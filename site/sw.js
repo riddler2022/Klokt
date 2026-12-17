@@ -1,4 +1,4 @@
-const CACHE = "klokt-v2";
+const CACHE = "klokt-v3";
 const ASSETS = [
   "./",
   "./index.html",
