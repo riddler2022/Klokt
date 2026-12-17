@@ -30,3 +30,7 @@ create policy "anon can record paywall events"
   on public.paywall_events
   for insert to anon
   with check (true);
+
+grant insert on public.waitlist to anon;
+grant insert on public.paywall_events to anon;
+grant usage on sequence public.paywall_events_id_seq to anon;

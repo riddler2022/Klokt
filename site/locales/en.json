@@ -20,7 +20,7 @@
     "title": "Get early access",
     "emailLabel": "Email address",
     "emailPlaceholder": "you@example.com",
-    "consent": "I agree that Klokt stores my email address to contact me about the launch. Stored in the EU, used for nothing else, easy to unsubscribe.",
+    "consent": "I agree that Klokt stores my email address to contact me about the launch and to send me the newsletter. Stored in the EU, used for nothing else, easy to unsubscribe.",
     "submit": "Join the waitlist",
     "submitting": "Joining…",
     "errorEmail": "Please enter a valid email address.",

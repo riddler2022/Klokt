@@ -20,7 +20,7 @@
     "title": "Få tidig tillgång",
     "emailLabel": "E-postadress",
     "emailPlaceholder": "du@exempel.se",
-    "consent": "Jag godkänner att Klokt lagrar min e-postadress för att kontakta mig inför lanseringen. Lagras i EU, används till inget annat, lätt att avanmäla.",
+    "consent": "Jag godkänner att Klokt lagrar min e-postadress för att kontakta mig inför lanseringen och skicka mig nyhetsbrev. Lagras i EU, används till inget annat, lätt att avanmäla.",
     "submit": "Gå med i väntelistan",
     "submitting": "Registrerar…",
     "errorEmail": "Ange en giltig e-postadress.",
