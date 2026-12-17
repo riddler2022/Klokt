@@ -40,18 +40,18 @@ const Backend = (() => {
 
   async function signup(email, consent, locale) {
     if (supabaseUrl && supabaseKey) {
+      const token = crypto.randomUUID();
       const { ok, status, data } = await requestJson(`${supabaseUrl}/rest/v1/waitlist`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
           apikey: supabaseKey,
-          Authorization: `Bearer ${supabaseKey}`,
-          Prefer: "return=representation"
+          Authorization: `Bearer ${supabaseKey}`
         },
-        body: JSON.stringify([{ email, locale, consent }])
+        body: JSON.stringify([{ id: token, email, locale, consent }])
       });
       if (!ok) throw new BackendError(supabaseErrorCode(data, status));
-      return { token: data[0].id };
+      return { token };
     }
     const { ok, data } = await requestJson(`${apiBase}/api/waitlist`, {
       method: "POST",
