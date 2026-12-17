@@ -1,6 +1,6 @@
 # STATUS
 
-_Last updated: 2026-12-17 (by Vibe, routing session)_
+_Last updated: 2026-12-17 (by Vibe, routing session 2)_
 
 ## Current phase
 Phase 0 — Validate (months 0–3)
@@ -13,24 +13,25 @@ Phase 0 — Validate (months 0–3)
 - [ ] Aggregator sandbox working on own accounts (descriptor quality assessed)
 
 ## Current assessment (2026-12-17)
-Landing page deployed at https://riddler2022.github.io/Klokt/ (GitHub Pages).
-Fake-door implemented correctly: distinct 59 kr/mo Premium step with separate
-acceptance page + waitlist fallback. Copy covers 4-axis rubric, sourcing, GDPR.
+Landing page live at https://riddler2022.github.io/Klokt/ (GitHub Pages).
+Funnel verified end to end: waitlist signups and fake-paywall accept/decline
+stored separately in Supabase (EU); Swedish version visible; own-email test passed.
+Bottleneck moved from build to acquisition: funnel exists, no traffic yet.
 
 ## Blockers
-- UNVERIFIED: where the signup form posts and whether waitlist signups and
-  paywall accept vs decline are recorded as countable, queryable events.
-  Gate metrics do not exist until this is confirmed.
-- Site is English-only; Swedish copy needed before pushing traffic.
-- No custom domain yet (klokt.se) — credibility for waitlist.
+- None technical. Need top-of-funnel: content channel + personal-network push.
 
 ## This week's actions
-1. Confirm/fix form backend: persist submissions + distinct accept/decline events (BLOCKING; Vibe Code)
-2. Push first traffic to landing page (content channel first post links to it)
-3. Enable Banking sandbox: connect own accounts, dump 50 transactions
-4. Draft interview script; book 5 interviews (Work chat)
-5. Begin top-25 brand research in Vendor data chat (Work chat)
-6. Small Vibe Code tasks: Swedish copy (sv.json), custom domain
+1. Work chat 4 (Ops & content): first post (en+sv) + 4-week cadence aimed at waitlist signups (NEXT)
+2. Personal network push for waitlist signups (target: first 200)
+3. Work chat 3 (Vendor data): start top-25 Swedish brand hand-research with provenance (parallel, weekly)
+4. Code session 3 (Spike): Enable Banking sandbox, own accounts, 50 transactions, descriptor verdict (timeboxed)
+5. Draft interview script; book 5 interviews (Work chat, this week)
+
+## Chat routing plan (from setup doc)
+- Chat 2 (Strategy & decisions): engage when ~100 signups (price sanity check) or DPIA scoping nears Phase 1. Not yet.
+- Code session 1 (Main app): DO NOT open before Phase 0 gates pass (own rule).
+- Cadence after this week: chats 3 and 4 weekly; Co-pilot weekly + when blocked.
 
 ## Decisions log
 | Date | Decision | Rationale | Status |
@@ -43,7 +44,9 @@ acceptance page + waitlist fallback. Copy covers 4-axis rubric, sourcing, GDPR.
 | 2026-12-11 | Freemium hypothesis 59–79 kr/mo | To validate, not assume | Testing |
 | 2026-12-15 | Fake-paywall must be a distinct tracked step (accept vs abandon), not an afterthought | Gate metric is meaningless without clean measurement | Active |
 | 2026-12-17 | GitHub Pages hosting is fine for Phase 0; add custom domain + EU form backend, no rebuild | Hosting platform is not a gate factor | Active |
+| 2026-12-17 | Waitlist + paywall events stored separately in Supabase (EU) | Verified end-to-end with own email test | Done |
 
 ## Open questions
 - Swedish willingness to pay (Phase 0 test answers)
 - Ethics vs climate demand split (interviews)
+- Where does first traffic come from beyond personal network (content cadence answer)
