@@ -109,8 +109,10 @@
     "englishBelow": "Engelsk version nedan",
     "cta": "Klokt lanseras i Sverige snart. Gå med i väntelistan och var först i kön."
   },
+  "nav": {
+    "blog": "Blogg"
+  },
   "footer": {
-    "blog": "Blogg",
     "rss": "RSS",
     "storage": "Dina data stannar i EU.",
     "rights": "© 2026 Klokt. Alla rättigheter förbehållna."
