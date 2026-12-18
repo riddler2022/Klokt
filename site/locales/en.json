@@ -109,8 +109,10 @@
     "englishBelow": "English version below",
     "cta": "Klokt launches in Sweden soon. Join the waitlist and be first in line."
   },
+  "nav": {
+    "blog": "Blog"
+  },
   "footer": {
-    "blog": "Blog",
     "rss": "RSS",
     "storage": "Your data stays in the EU.",
     "rights": "© 2026 Klokt. All rights reserved."
