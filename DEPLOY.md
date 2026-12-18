@@ -141,3 +141,28 @@ Returns signups (total + per locale), `paywall.shown/accepted/abandoned`, and
 acceptance rates (of shown, and of decided). Raw data: `signups.json` and
 `events.jsonl` in `DATA_DIR`. No IP addresses are stored anywhere; the rate
 limiter is in-memory only.
+
+## Blog
+
+`site/blog/` is a plain static directory: no build step, no JavaScript
+frameworks, no trackers, no external fonts or scripts — everything is served
+from `site/`, same as the landing page. Pages reuse `site/css/style.css` and the
+site i18n (`site/locales/`, keys under `blog.*` and `footer.*`) for chrome; post
+bodies are authored content, Swedish first with an English version below a
+language divider so one URL serves both.
+
+Publishing a post:
+
+1. Copy `site/blog/post-template.html` to `site/blog/<post-name>.html`
+   (kebab-case).
+2. Write the Swedish body, then the English version below the divider. Update
+   `<title>`, meta/og description, date and teaser.
+3. Add a card at the top of the list in `site/blog/index.html` (newest first).
+4. Add an `<item>` to `site/blog/rss.xml`. Links there are absolute URLs and
+   currently point at `https://riddler2022.github.io/Klokt/…` — update them if a
+   custom domain is added.
+5. Add the new file to the precache list in `site/sw.js` and bump `CACHE` in the
+   same commit (see the rule above about config/cache changes).
+
+Never add analytics, comments, cookie banners or embedded content to the blog —
+privacy positioning is the product.

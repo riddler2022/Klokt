@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Klokt blogg</title>
+    <link>https://riddler2022.github.io/Klokt/blog/</link>
+    <description>Etisk privatekonomi för Sverige — anteckningar från bygget av Klokt.</description>
+    <language>sv</language>
+    <item>
+      <title>Varje krona är en röst</title>
+      <link>https://riddler2022.github.io/Klokt/blog/every-krona-is-a-vote.html</link>
+      <guid isPermaLink="true">https://riddler2022.github.io/Klokt/blog/every-krona-is-a-vote.html</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Varje köp är en röst — men de flesta av oss vet inte vad vi röstat på. Om varför Klokt börjar med budgeten, och varför varje omdöme måste bära sin källa.</description>
+    </item>
+  </channel>
+</rss>

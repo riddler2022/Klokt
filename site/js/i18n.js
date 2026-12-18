@@ -33,6 +33,8 @@ function applyTranslations(root = document) {
 
 function renderDynamicLists() {
   const axesList = document.getElementById("axes-list");
+  if (!axesList) return;
+
   axesList.replaceChildren(
     ...t("axes.items").map((item) => {
       const li = document.createElement("li");
@@ -98,10 +100,15 @@ async function setLocale(locale) {
   try {
     localStorage.setItem("klokt.locale", locale);
   } catch (err) {}
-  document.documentElement.lang = messages.meta.htmlLang || locale;
-  document.title = messages.meta.title;
-  document.querySelector('meta[name="description"]').setAttribute("content", messages.meta.description);
-  document.querySelector('meta[property="og:description"]').setAttribute("content", messages.meta.description);
+  if (!document.body.hasAttribute("data-static-meta")) {
+    document.documentElement.lang = messages.meta.htmlLang || locale;
+    const titleKey = document.body.getAttribute("data-title-key") || "meta.title";
+    document.title = t(titleKey);
+    const descriptionKey = document.body.getAttribute("data-description-key");
+    const description = descriptionKey ? t(descriptionKey) : messages.meta.description;
+    document.querySelector('meta[name="description"]').setAttribute("content", description);
+    document.querySelector('meta[property="og:description"]').setAttribute("content", description);
+  }
   document.getElementById("lang-switch").setAttribute("aria-label", t("lang.navAria"));
   applyTranslations();
   renderDynamicLists();

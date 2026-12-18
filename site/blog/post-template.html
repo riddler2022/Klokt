@@ -1,0 +1,69 @@
+<!doctype html>
+<!--
+  Klokt blog post template.
+
+  Copy this file to site/blog/<post-name>.html (kebab-case), then:
+  1. Fill in <title>, meta/og description, h1, date and teaser.
+  2. Write the Swedish body first; English goes below the language divider.
+  3. Add a card at the TOP of the list in site/blog/index.html (newest first).
+  4. Add an <item> to site/blog/rss.xml (absolute URLs).
+  5. Add the new file to the precache list in site/sw.js and bump CACHE.
+  UI labels (back link, divider, CTA, footer) are translated via site/locales/ —
+  never hardcode them.
+-->
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Posttitel — Klokt blogg</title>
+  <meta name="description" content="Enradig teaser för delningar och sökresultat.">
+  <meta property="og:title" content="Posttitel — Klokt blogg">
+  <meta property="og:description" content="Enradig teaser för delningar och sökresultat.">
+  <link rel="icon" type="image/svg+xml" href="../icons/icon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-static-meta>
+  <header class="site-header">
+    <a class="brand" href="../">Klokt</a>
+    <nav id="lang-switch" class="lang-switch"></nav>
+  </header>
+
+  <main>
+    <section class="view">
+      <a class="back-link" href="./" data-i18n="blog.backToBlog"></a>
+      <h1>Posttitel</h1>
+      <p class="meta">
+        <time datetime="YYYY-MM-DD">YYYY-MM-DD</time>
+        <span class="lang-tag">SV + EN</span>
+      </p>
+
+      <article class="post-body" lang="sv">
+        <p>Svensk text först — den är källan för den publicerade versionen.</p>
+      </article>
+
+      <div class="lang-divider"><span data-i18n="blog.englishBelow"></span></div>
+
+      <article class="post-body" lang="en">
+        <p>English version follows the divider, so one URL serves both languages.</p>
+      </article>
+
+      <section class="cta-box">
+        <p data-i18n="blog.cta"></p>
+        <a class="primary" href="../" data-i18n="signup.submit"></a>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="./rss.xml" data-i18n="footer.rss"></a></p>
+    <p data-i18n="footer.storage"></p>
+    <p data-i18n="footer.rights"></p>
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script>initI18n();</script>
+</body>
+</html>
