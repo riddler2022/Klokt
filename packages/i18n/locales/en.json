@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "appName": "Klokt",
+    "tagline": "Ethical budgeting"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong. Please try again.",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "search": "Search",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "close": "Close",
+    "refresh": "Refresh",
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "nav": {
+    "accounts": "Accounts",
+    "transactions": "Transactions",
+    "budgets": "Budgets",
+    "subscriptions": "Subscriptions",
+    "goals": "Goals",
+    "cashflow": "Cash flow",
+    "ethics": "Ethics",
+    "settings": "Settings"
+  },
+  "auth": {
+    "welcome": "Welcome to Klokt",
+    "connectBank": "Connect your bank",
+    "connectBankHint": "Secure login via BankID. Read-only access through a licensed provider. We never see your credentials.",
+    "connecting": "Connecting…",
+    "bankSelect": "Choose your bank",
+    "authError": "Could not connect. Please try again.",
+    "consentRequired": "We need your consent to access your accounts.",
+    "loggedIn": "You're connected"
+  },
+  "accounts": {
+    "title": "Accounts",
+    "empty": "No accounts yet. Connect a bank to get started.",
+    "balance": "Balance",
+    "connectAnother": "Connect another account",
+    "detail": {
+      "transactions": "Transactions",
+      "noTransactions": "No transactions in this period."
+    }
+  },
+  "transactions": {
+    "title": "Transactions",
+    "empty": "No transactions found.",
+    "searchPlaceholder": "Search transactions…",
+    "category": "Category",
+    "recategorize": "Recategorize",
+    "selectCategory": "Select a category",
+    "amount": "Amount",
+    "date": "Date",
+    "description": "Description",
+    "sensitive": "Sensitive transaction",
+    "sensitiveHint": "This transaction is in a sensitive category and is not analyzed or stored."
+  },
+  "categories": {
+    "groceries": "Groceries",
+    "transport": "Transport",
+    "dining": "Dining",
+    "housing": "Housing",
+    "utilities": "Utilities",
+    "subscriptions": "Subscriptions",
+    "health": "Health",
+    "entertainment": "Entertainment",
+    "shopping": "Shopping",
+    "travel": "Travel",
+    "other": "Other",
+    "union-dues": "Union dues",
+    "political-donations": "Political donations",
+    "religious-donations": "Religious donations",
+    "health-pharmacy": "Pharmacy",
+    "health-clinic": "Healthcare"
+  },
+  "budgets": {
+    "title": "Budgets",
+    "empty": "No budgets set for this month.",
+    "addBudget": "Add budget",
+    "monthlyBudget": "Monthly budget",
+    "spent": "Spent",
+    "remaining": "Remaining",
+    "overBudget": "Over budget",
+    "onTrack": "On track",
+    "selectCategory": "Select category",
+    "enterAmount": "Enter amount",
+    "setForMonth": "Set for {{month}}"
+  },
+  "subscriptions": {
+    "title": "Subscriptions",
+    "empty": "No subscriptions detected yet.",
+    "detected": "Detected subscriptions",
+    "monthlyCost": "Monthly cost",
+    "nextCharge": "Next charge",
+    "recurring": "Recurring",
+    "detecting": "Detecting subscriptions…"
+  },
+  "goals": {
+    "title": "Goals",
+    "empty": "No savings goals yet.",
+    "addGoal": "Add goal",
+    "target": "Target",
+    "current": "Current",
+    "remaining": "Remaining",
+    "targetDate": "Target date",
+    "namePlaceholder": "Goal name",
+    "create": "Create goal"
+  },
+  "cashflow": {
+    "title": "Cash flow",
+    "income": "Income",
+    "expenses": "Expenses",
+    "net": "Net",
+    "thisMonth": "This month",
+    "lastMonth": "Last month",
+    "trends": "Spending trends",
+    "netWorth": "Net worth"
+  },
+  "consent": {
+    "title": "Reconnect your bank",
+    "expired": "Your bank connection has expired. Reconnect to continue syncing.",
+    "expiresSoon": "Your bank connection expires soon. Reconnect to avoid interruption.",
+    "expiresAt": "Expires {{date}}",
+    "reconnect": "Reconnect",
+    "active": "Connection active"
+  },
+  "firewall": {
+    "sensitiveDetected": "Sensitive transaction",
+    "sensitiveNotice": "This transaction is in a sensitive category (e.g. union dues, donations, health). It is filtered on your device and never scored or shared.",
+    "learnMore": "Learn more"
+  },
+  "ethics": {
+    "title": "Ethics ratings",
+    "comingSoon": "Ethics ratings are coming in Phase 1.",
+    "axes": {
+      "labor": "Working conditions",
+      "climate": "Climate impact",
+      "governance": "Ownership",
+      "supply-chain": "Supply chain"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "currency": "Currency",
+    "dataStorage": "Data storage",
+    "euOnly": "Your data is stored in the EU.",
+    "exportData": "Export my data",
+    "deleteAccount": "Delete my account"
+  },
+  "errors": {
+    "network": "Could not reach the server. Check your connection.",
+    "auth": "Authentication failed. Please reconnect.",
+    "consentExpired": "Your bank consent has expired. Please reconnect.",
+    "notFound": "Not found.",
+    "validation": "Please check your input."
+  }
+}

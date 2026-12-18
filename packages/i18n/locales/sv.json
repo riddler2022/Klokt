@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "appName": "Klokt",
+    "tagline": "Etisk privatekonomi"
+  },
+  "common": {
+    "loading": "Laddar…",
+    "error": "Något gick fel. Försök igen.",
+    "retry": "Försök igen",
+    "save": "Spara",
+    "cancel": "Avbryt",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "confirm": "Bekräfta",
+    "back": "Tillbaka",
+    "next": "Nästa",
+    "done": "Klart",
+    "search": "Sök",
+    "all": "Alla",
+    "none": "Inget",
+    "yes": "Ja",
+    "no": "Nej",
+    "close": "Stäng",
+    "refresh": "Uppdatera",
+    "settings": "Inställningar",
+    "logout": "Logga ut"
+  },
+  "nav": {
+    "accounts": "Konton",
+    "transactions": "Transaktioner",
+    "budgets": "Budgetar",
+    "subscriptions": "Prenumerationer",
+    "goals": "Mål",
+    "cashflow": "Kassaflöde",
+    "ethics": "Etik",
+    "settings": "Inställningar"
+  },
+  "auth": {
+    "welcome": "Välkommen till Klokt",
+    "connectBank": "Koppla din bank",
+    "connectBankHint": "Säkert login via BankID. Skrivskyddad åtkomst via en licensierad leverantör. Vi ser aldrig dina inloggningsuppgifter.",
+    "connecting": "Ansluter…",
+    "bankSelect": "Välj din bank",
+    "authError": "Kunde inte ansluta. Försök igen.",
+    "consentRequired": "Vi behöver ditt samtycke för att komma åt dina konton.",
+    "loggedIn": "Du är ansluten"
+  },
+  "accounts": {
+    "title": "Konton",
+    "empty": "Inga konton ännu. Koppla en bank för att komma igång.",
+    "balance": "Saldo",
+    "connectAnother": "Koppla ett konto till",
+    "detail": {
+      "transactions": "Transaktioner",
+      "noTransactions": "Inga transaktioner i denna period."
+    }
+  },
+  "transactions": {
+    "title": "Transaktioner",
+    "empty": "Inga transaktioner hittades.",
+    "searchPlaceholder": "Sök transaktioner…",
+    "category": "Kategori",
+    "recategorize": "Byt kategori",
+    "selectCategory": "Välj en kategori",
+    "amount": "Belopp",
+    "date": "Datum",
+    "description": "Beskrivning",
+    "sensitive": "Känslig transaktion",
+    "sensitiveHint": "Denna transaktion tillhör en känslig kategori och analyseras eller lagras inte."
+  },
+  "categories": {
+    "groceries": "Mat & dagligvaror",
+    "transport": "Transport",
+    "dining": "Restaurang & café",
+    "housing": "Boende",
+    "utilities": "El & uppvärmning",
+    "subscriptions": "Prenumerationer",
+    "health": "Hälsa",
+    "entertainment": "Nöje",
+    "shopping": "Shopping",
+    "travel": "Resor",
+    "other": "Övrigt",
+    "union-dues": "Fackavgift",
+    "political-donations": "Politiska donationer",
+    "religious-donations": "Religiösa donationer",
+    "health-pharmacy": "Apotek",
+    "health-clinic": "Vård"
+  },
+  "budgets": {
+    "title": "Budgetar",
+    "empty": "Inga budgetar för denna månad.",
+    "addBudget": "Lägg till budget",
+    "monthlyBudget": "Månadsbudget",
+    "spent": "Förbrukat",
+    "remaining": "Kvar",
+    "overBudget": "Över budget",
+    "onTrack": "I fas",
+    "selectCategory": "Välj kategori",
+    "enterAmount": "Ange belopp",
+    "setForMonth": "Satt för {{month}}"
+  },
+  "subscriptions": {
+    "title": "Prenumerationer",
+    "empty": "Inga prenumerationer upptäckta ännu.",
+    "detected": "Upptäckta prenumerationer",
+    "monthlyCost": "Månadskostnad",
+    "nextCharge": "Nästa dragning",
+    "recurring": "Återkommande",
+    "detecting": "Upptäcker prenumerationer…"
+  },
+  "goals": {
+    "title": "Mål",
+    "empty": "Inga sparmål ännu.",
+    "addGoal": "Lägg till mål",
+    "target": "Målbelopp",
+    "current": "Nuvarande",
+    "remaining": "Kvar till mål",
+    "targetDate": "Måldatum",
+    "namePlaceholder": "Mål",
+    "create": "Skapa mål"
+  },
+  "cashflow": {
+    "title": "Kassaflöde",
+    "income": "Inkomster",
+    "expenses": "Utgifter",
+    "net": "Netto",
+    "thisMonth": "Denna månad",
+    "lastMonth": "Förra månaden",
+    "trends": "Konsumtionstrender",
+    "netWorth": "Förmögenhet"
+  },
+  "consent": {
+    "title": "Anslut banken igen",
+    "expired": "Din bankanslutning har upphört. Anslut igen för att fortsätta synka.",
+    "expiresSoon": "Din bankanslutning löper snart ut. Anslut igen för att undvika avbrott.",
+    "expiresAt": "Går ut {{date}}",
+    "reconnect": "Anslut igen",
+    "active": "Anslutning aktiv"
+  },
+  "firewall": {
+    "sensitiveDetected": "Känslig transaktion",
+    "sensitiveNotice": "Denna transaktion tillhör en känslig kategori (t.ex. fackavgift, donationer, vård). Den filtreras på din enhet och betygsätts eller delas aldrig.",
+    "learnMore": "Läs mer"
+  },
+  "ethics": {
+    "title": "Företagsomdömen",
+    "comingSoon": "Företagsomdömen kommer i Phase 1.",
+    "axes": {
+      "labor": "Arbetsvillkor",
+      "climate": "Klimatpåverkan",
+      "governance": "Ägande",
+      "supply-chain": "Leveranskedja"
+    }
+  },
+  "settings": {
+    "title": "Inställningar",
+    "language": "Språk",
+    "currency": "Valuta",
+    "dataStorage": "Datalagring",
+    "euOnly": "Dina data lagras i EU.",
+    "exportData": "Exportera mina data",
+    "deleteAccount": "Radera mitt konto"
+  },
+  "errors": {
+    "network": "Kunde inte nå servern. Kontrollera din anslutning.",
+    "auth": "Autentiseringen misslyckades. Anslut igen.",
+    "consentExpired": "Ditt bank samtycke har upphört. Anslut igen.",
+    "notFound": "Hittades inte.",
+    "validation": "Kontrollera din inmatning."
+  }
+}
