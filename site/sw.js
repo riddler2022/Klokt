@@ -1,4 +1,4 @@
-const CACHE = "klokt-v5";
+const CACHE = "klokt-v6";
 const ASSETS = [
   "./",
   "./index.html",
@@ -10,7 +10,10 @@ const ASSETS = [
   "./locales/en.json",
   "./locales/sv.json",
   "./manifest.webmanifest",
-  "./icons/icon.svg"
+  "./icons/icon.svg",
+  "./blog/",
+  "./blog/every-krona-is-a-vote.html",
+  "./blog/rss.xml"
 ];
 
 self.addEventListener("install", (event) => {

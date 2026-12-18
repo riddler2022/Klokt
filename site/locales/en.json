@@ -102,7 +102,16 @@
     "title": "You're on the waitlist",
     "text": "No problem — early access is free and you'll hear from us before launch. If you change your mind about Premium, the founding offer will still be in your inbox."
   },
+  "blog": {
+    "title": "Klokt blog",
+    "description": "Notes from building Klokt: ethical budgeting for Sweden — privacy, sources and what we learn along the way.",
+    "backToBlog": "← All posts",
+    "englishBelow": "English version below",
+    "cta": "Klokt launches in Sweden soon. Join the waitlist and be first in line."
+  },
   "footer": {
+    "blog": "Blog",
+    "rss": "RSS",
     "storage": "Your data stays in the EU.",
     "rights": "© 2026 Klokt. All rights reserved."
   }

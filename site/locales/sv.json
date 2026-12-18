@@ -102,7 +102,16 @@
     "title": "Du är med i väntelistan",
     "text": "Inga problem — tidig tillgång är gratis och du hör från oss före lanseringen. Ångrar du dig om Premium finns founding-erbjudandet kvar i din inkorg."
   },
+  "blog": {
+    "title": "Klokt blogg",
+    "description": "Anteckningar från bygget av Klokt: etisk privatekonomi för Sverige — integritet, källor och vad vi lär oss på vägen.",
+    "backToBlog": "← Alla inlägg",
+    "englishBelow": "Engelsk version nedan",
+    "cta": "Klokt lanseras i Sverige snart. Gå med i väntelistan och var först i kön."
+  },
   "footer": {
+    "blog": "Blogg",
+    "rss": "RSS",
     "storage": "Dina data stannar i EU.",
     "rights": "© 2026 Klokt. Alla rättigheter förbehållna."
   }
