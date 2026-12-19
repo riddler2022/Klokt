@@ -74,29 +74,39 @@
     "items": [
       "Dina data lagras i EU, hela vägen.",
       "Känsliga kategorier — fackavgifter, donationer, hälsa — identifieras i din telefon och aldrig poängsätts eller lagras.",
-      "Vi säljer aldrig data. Affärsmodellen är en prenumeration, inte bevakning."
+      "Vi säljer aldrig data. Klokt är betalt från dag ett — det är därför vi aldrig behöver sälja dina data."
     ]
   },
   "paywall": {
     "badge": "Founding-erbjudande",
     "title": "Klokt Premium",
-    "lead": "Det kostnadsfria täcker budgeteringen. Premium är för dig som vill ha hela etiklagret:",
+    "lead": "Klokt är en betalapp från dag ett — en prenumeration, allt ingår:",
     "price": "59 kr/mån",
-    "priceNote": "Founding-pris — gäller så länge du behåller prenumerationen. Säg upp när som helst.",
+    "priceNote": "Dina första 3 månader är gratis som founding-medlem. Därefter 59 kr/mån. Säg upp när som helst.",
     "benefits": [
+      "Full privatekonomi: konton, kategorier, budgetar, prenumerationer och mål",
       "Omdömen om företagen du handlar hos, med källor",
       "Månatlig etiksammanfattning över alla fyra dimensioner",
       "Förslag på bättre alternativ där du faktiskt handlar",
       "Tidig tillgång till nya funktioner — och en röst om vad som byggs"
     ],
-    "accept": "Ja — reservera 59 kr/mån",
+    "accept": "Ja — 3 månader gratis, därefter 59 kr/mån",
     "decline": "Nej tack, väntelistan räcker",
     "processing": "Ett ögonblick…",
     "errorNetwork": "Servern kunde inte nås, men din plats i väntelistan är säker."
   },
   "accepted": {
     "title": "Tack — det svaret betyder något",
-    "text": "Ärligt talat, från ett litet företag: det här var ett pristest, och du kommer inte debiteras. Du sa just till oss att 59 kr/mån är ett rimligt pris för omdömen med källor. När Klokt lanseras får du founding-priset och Premium gratis i tre månader."
+    "text": "Ärligt talat, från ett litet företag: det här var ett pristest, och du kommer inte debiteras. Du sa just till oss att en betald, integritetsförst Klokt för 59 kr/mån är värd det. Vid lanseringen börjar du med tre månader gratis — därefter är det 59 kr/mån. Att Klokt är betalt från dag ett är vår garanti för att vi aldrig säljer dina data."
+  },
+  "returning": {
+    "title": "Du är med i väntelistan",
+    "text": "Tack för att du gick med — vi hör av oss inför lanseringen. Founding-erbjudandet ligger kvar i din inkorg om du vill fundera."
+  },
+  "status": {
+    "title": "Hur långt vi har kommit",
+    "lead": "Klokt lanseras i Sverige när 500 personer har gått med i väntelistan. Fältet uppdateras live från antalet anmälda — utan spårning.",
+    "signupsLabel": "anmälda mot lansering"
   },
   "abandoned": {
     "title": "Du är med i väntelistan",

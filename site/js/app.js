@@ -13,10 +13,23 @@ const SIGNUP_ERROR_KEYS = {
 };
 
 function showView(name) {
-  ["hero", "paywall", "accepted", "abandoned"].forEach((view) => {
+  ["hero", "paywall", "accepted", "abandoned", "returning"].forEach((view) => {
     document.getElementById(`view-${view}`).hidden = view !== name;
   });
   window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
+}
+
+function storeToken(token) {
+  try {
+    localStorage.setItem("klokt.token", token);
+    sessionStorage.removeItem("klokt.token");
+  } catch (err) {}
+}
+
+function storePaywallDecision(decision) {
+  try {
+    localStorage.setItem("klokt.paywall", decision);
+  } catch (err) {}
 }
 
 function showError(el, message) {
@@ -68,9 +81,7 @@ async function handleSignup(event) {
   try {
     const data = await Backend.signup(email, consent, I18n.locale);
     state.token = data.token;
-    try {
-      sessionStorage.setItem("klokt.token", state.token);
-    } catch (err) {}
+    storeToken(state.token);
     showPaywall();
   } catch (err) {
     showError(errorEl, errorMessage(err, "signup.errorGeneric"));
@@ -108,18 +119,37 @@ async function handlePaywallChoice(accepted) {
     statusEl.hidden = false;
     return;
   }
+  storePaywallDecision(accepted ? "accepted" : "abandoned");
   showView(accepted ? "accepted" : "abandoned");
 }
 
 function restoreSession() {
   let token = null;
   try {
-    token = sessionStorage.getItem("klokt.token");
+    token = localStorage.getItem("klokt.token");
   } catch (err) {}
   if (token) {
     state.token = token;
-    showPaywall();
+    showView("returning");
+    return true;
   }
+  return false;
+}
+
+async function loadGateProgress() {
+  try {
+    const data = await Backend.gateProgress();
+    if (!data) return;
+    const signups = Number(data.signups) || 0;
+    const gate = Number(data.gate) || 500;
+    const percent = Math.min(100, Math.round((signups / gate) * 1000) / 10);
+    document.getElementById("gate-progress-count").textContent = String(signups);
+    const bar = document.getElementById("gate-progress");
+    bar.setAttribute("aria-valuemax", String(gate));
+    bar.setAttribute("aria-valuenow", String(signups));
+    document.getElementById("gate-progress-fill").style.width = percent + "%";
+    document.getElementById("view-status").hidden = false;
+  } catch (err) {}
 }
 
 async function initApp() {
@@ -128,7 +158,9 @@ async function initApp() {
   document.getElementById("paywall-decline").addEventListener("click", () => handlePaywallChoice(false));
 
   await initI18n();
-  restoreSession();
+  if (!restoreSession()) {
+    loadGateProgress();
+  }
 
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     try {

@@ -34,3 +34,18 @@ create policy "anon can record paywall events"
 grant insert on public.waitlist to anon;
 grant insert on public.paywall_events to anon;
 grant usage on sequence public.paywall_events_id_seq to anon;
+
+create or replace function public.gate_progress()
+returns json
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select json_build_object(
+    'signups', (select count(*) from public.waitlist),
+    'gate', 500
+  );
+$$;
+
+grant execute on function public.gate_progress() to anon;

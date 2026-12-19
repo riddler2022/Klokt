@@ -130,8 +130,17 @@ YOUR-DOMAIN {
 
 Gate (ROADMAP.md): ≥500 waitlist signups AND ≥5% fake-paywall acceptance at 59 kr/mo.
 
+The landing page shows a live progress bar toward the 500-signup gate. On the
+Supabase path it reads from the `gate_progress()` function in
+`supabase/schema.sql` — a security-definer RPC that returns **only counts**
+(signups and the gate value), never personal data; anon can execute it but
+cannot read the `waitlist` table. On the self-hosted backend path the section
+stays hidden (the metrics endpoint is admin-gated by design).
+
 The paywall is a distinct step with three separately recorded events, all tied to
 the signup's anonymous token: `shown` (denominator), `accepted`, `abandoned`.
+Each browser records its paywall decision once (`localStorage`), so returning
+visitors never re-inflate the `shown` count.
 
 ```bash
 curl -s -H "Authorization: Bearer $ADMIN_TOKEN" https://YOUR-DOMAIN/api/metrics
