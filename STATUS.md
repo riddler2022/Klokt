@@ -1,6 +1,6 @@
 # STATUS
 
-_Last updated: 2026-12-17 (by Vibe, routing session 2)_
+_Last updated: 2026-12-19 (by Vibe, routing session 3)_
 
 ## Current phase
 Phase 0 — Validate (months 0–3)
@@ -45,6 +45,8 @@ Bottleneck moved from build to acquisition: funnel exists, no traffic yet.
 | 2026-12-15 | Fake-paywall must be a distinct tracked step (accept vs abandon), not an afterthought | Gate metric is meaningless without clean measurement | Active |
 | 2026-12-17 | GitHub Pages hosting is fine for Phase 0; add custom domain + EU form backend, no rebuild | Hosting platform is not a gate factor | Active |
 | 2026-12-17 | Waitlist + paywall events stored separately in Supabase (EU) | Verified end-to-end with own email test | Done |
+| 2026-12-19 | MODEL CHANGE: drop freemium; paid-only with 3 months free for early adopters, price set after Chat 2 research | Revenue needed earlier to run the app | Active |
+| 2026-12-19 | Channels confirmed: Instagram primary, Reddit secondary (Svenskarna och internet 2026: Instagram #1 daily use; Reddit in long-term growth) | Data-backed channel choice | Active |
 | 2026-12-18 | No freemium — Klokt is paid from day one: 59 kr/mo, first 3 months free as the founding offer. Paywall gate now measures whole-app acceptance at 59 kr/mo | Transparency: a paid app is the guarantee we never sell data. Supersedes the freemium hypothesis above; price stays 59 kr/mo for now, to be revisited after research | Active |
 
 ## Open questions
