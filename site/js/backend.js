@@ -85,5 +85,22 @@ const Backend = (() => {
     return true;
   }
 
-  return { signup, recordEvent };
+  async function gateProgress() {
+    if (supabaseUrl && supabaseKey) {
+      const { ok, status, data } = await requestJson(`${supabaseUrl}/rest/v1/rpc/gate_progress`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          apikey: supabaseKey,
+          Authorization: `Bearer ${supabaseKey}`
+        },
+        body: JSON.stringify({})
+      });
+      if (!ok) throw new BackendError(supabaseErrorCode(data, status));
+      return data;
+    }
+    return null;
+  }
+
+  return { signup, recordEvent, gateProgress };
 })();

@@ -45,6 +45,7 @@ Bottleneck moved from build to acquisition: funnel exists, no traffic yet.
 | 2026-12-15 | Fake-paywall must be a distinct tracked step (accept vs abandon), not an afterthought | Gate metric is meaningless without clean measurement | Active |
 | 2026-12-17 | GitHub Pages hosting is fine for Phase 0; add custom domain + EU form backend, no rebuild | Hosting platform is not a gate factor | Active |
 | 2026-12-17 | Waitlist + paywall events stored separately in Supabase (EU) | Verified end-to-end with own email test | Done |
+| 2026-12-18 | No freemium — Klokt is paid from day one: 59 kr/mo, first 3 months free as the founding offer. Paywall gate now measures whole-app acceptance at 59 kr/mo | Transparency: a paid app is the guarantee we never sell data. Supersedes the freemium hypothesis above; price stays 59 kr/mo for now, to be revisited after research | Active |
 
 ## Open questions
 - Swedish willingness to pay (Phase 0 test answers)

@@ -42,6 +42,15 @@
         <p id="form-error" class="form-error" role="alert" aria-live="polite" hidden></p>
       </form>
 
+      <section id="view-status" class="content-block" aria-labelledby="status-title" hidden>
+        <h2 id="status-title" data-i18n="status.title"></h2>
+        <p data-i18n="status.lead"></p>
+        <div id="gate-progress" class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="500" aria-valuenow="0" aria-labelledby="status-title">
+          <div id="gate-progress-fill" class="progress-fill"></div>
+        </div>
+        <p class="progress-label"><strong id="gate-progress-count">0</strong> / 500 <span data-i18n="status.signupsLabel"></span></p>
+      </section>
+
       <section class="content-block" aria-labelledby="axes-title">
         <h2 id="axes-title" data-i18n="axes.title"></h2>
         <p class="lead" data-i18n="axes.lead"></p>
@@ -81,6 +90,11 @@
     <section id="view-abandoned" class="view" hidden>
       <h1 data-i18n="abandoned.title"></h1>
       <p class="lead" data-i18n="abandoned.text"></p>
+    </section>
+
+    <section id="view-returning" class="view" hidden>
+      <h1 data-i18n="returning.title"></h1>
+      <p class="lead" data-i18n="returning.text"></p>
     </section>
   </main>
 
