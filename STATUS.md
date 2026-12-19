@@ -48,6 +48,7 @@ Bottleneck moved from build to acquisition: funnel exists, no traffic yet.
 | 2026-12-19 | MODEL CHANGE: drop freemium; paid-only with 3 months free for early adopters, price set after Chat 2 research | Revenue needed earlier to run the app | Active |
 | 2026-12-19 | Channels confirmed: Instagram primary, Reddit secondary (Svenskarna och internet 2026: Instagram #1 daily use; Reddit in long-term growth) | Data-backed channel choice | Active |
 | 2026-12-18 | No freemium — Klokt is paid from day one: 59 kr/mo, first 3 months free as the founding offer. Paywall gate now measures whole-app acceptance at 59 kr/mo | Transparency: a paid app is the guarantee we never sell data. Supersedes the freemium hypothesis above; price stays 59 kr/mo for now, to be revisited after research | Active |
+| 2026-12-18 | Welcome email automated via Supabase Edge Function + Brevo (EU), one-click unsubscribe flagging the waitlist row; bulk sends must filter unsubscribed = false | Users expect a signup confirmation; GDPR-clean opt-out without extra infrastructure | Active |
 
 ## Open questions
 - Swedish willingness to pay (Phase 0 test answers)

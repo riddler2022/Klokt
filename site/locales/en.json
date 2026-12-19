@@ -23,6 +23,7 @@
     "consent": "I agree that Klokt stores my email address to contact me about the launch and to send me the newsletter. Stored in the EU, used for nothing else, easy to unsubscribe.",
     "submit": "Join the waitlist",
     "submitting": "Joining…",
+    "doneNotice": "You're on the waitlist — we'll be in touch before launch. The founding offer is in your inbox.",
     "errorEmail": "Please enter a valid email address.",
     "errorConsent": "We need your consent to store your email address.",
     "errorTaken": "That email address is already on the waitlist.",
@@ -98,10 +99,6 @@
   "accepted": {
     "title": "Thank you — that answer matters",
     "text": "This was a price test, and you will not be charged. You just told us that a paid, privacy-first Klokt at 59 kr/month is worth it. When we launch, you start with three months free — after that it is 59 kr/month. Klokt being paid from day one is our guarantee that we will never sell your data."
-  },
-  "returning": {
-    "title": "You're on the waitlist",
-    "text": "Thanks for joining — we'll be in touch before launch. The founding offer stays in your inbox if you want to think it over."
   },
   "status": {
     "title": "How far we've come",

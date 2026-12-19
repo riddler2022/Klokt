@@ -175,3 +175,31 @@ Publishing a post:
 
 Never add analytics, comments, cookie banners or embedded content to the blog —
 privacy positioning is the product.
+
+## Emails (welcome + one-click unsubscribe)
+
+Automated with two Supabase Edge Functions sending via **Brevo** (French
+company, EU-hosted, free tier 300 emails/day). Nothing sends until this is set
+up — the site only writes to Supabase.
+
+1. Brevo: create a free account, verify your sender address (Senders), then
+   create an SMTP/API key (SMTP & API → API keys).
+2. Supabase → SQL Editor: run the `alter table … unsubscribed` line at the end
+   of `supabase/schema.sql`.
+3. Supabase → Edge Functions: create `send-welcome` and `unsubscribe` and paste
+   each file from `supabase/functions/<name>/index.ts`.
+4. Edge Function secrets (Edge Functions → project → Secrets):
+   - `BREVO_API_KEY` — the key from step 1
+   - `SENDER_EMAIL` — your verified sender address
+   - `SITE_URL` — e.g. `https://riddler2022.github.io/Klokt`
+   (`SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are injected automatically.)
+5. Supabase → Database → Webhooks: create a hook on table `waitlist`, event
+   INSERT, that calls the `send-welcome` function.
+
+How unsubscribing works: every welcome email links to the `unsubscribe`
+function with the row's anonymous token; it flags `unsubscribed = true` via the
+service role (bypasses RLS — the anon role still cannot touch the table) and
+shows a bilingual confirmation page. **Before any bulk email is ever sent, it
+must filter `unsubscribed = false`** — Phase 0 only sends the triggered welcome
+email, so this is a rule for the future. GDPR deletion requests: delete the row
+in the Table Editor (anonymization on request is manual at this scale).
