@@ -60,7 +60,11 @@ Deno.serve(async (req) => {
       htmlContent: welcomeHtml(locale, unsubscribeUrl)
     })
   });
-  return new Response(JSON.stringify({ ok: brevoRes.ok }), {
+  let brevoBody = null;
+  try {
+    brevoBody = await brevoRes.json();
+  } catch (err) {}
+  return new Response(JSON.stringify({ ok: brevoRes.ok, brevo: brevoBody }), {
     status: 200,
     headers: { "content-type": "application/json" }
   });
