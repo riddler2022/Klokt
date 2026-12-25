@@ -4,7 +4,7 @@ function welcomeHtml(locale, unsubscribeUrl) {
   if (locale === "en") {
     return `
       <p>Hi!</p>
-      <p>Thanks for joining the Klokt waitlist. We'll email you when we launch — as a founding member you start with three months free, then it's 59 kr/month.</p>
+      <p>Thanks for joining the Klokt waitlist. We'll email you when we launch — as a founding member you start with three months free, then it's 79 kr/month.</p>
       <p>Meanwhile, we're writing on the blog about how the ratings are built and what we find: <a href="${SITE_URL}/blog/">Klokt blog</a></p>
       <p>Klokt is paid from day one — that is our guarantee that we will never sell your data.</p>
       <p style="font-size:12px;color:#666">Don't want emails from us? <a href="${unsubscribeUrl}">Unsubscribe</a>.</p>
@@ -12,7 +12,7 @@ function welcomeHtml(locale, unsubscribeUrl) {
   }
   return `
     <p>Hej!</p>
-    <p>Tack för att du går med i Klokt väntelista. Vi mejlar när vi lanserar — som founding-medlem börjar du med tre månader gratis, därefter 59 kr/mån.</p>
+    <p>Tack för att du går med i Klokt väntelista. Vi mejlar när vi lanserar — som founding-medlem börjar du med tre månader gratis, därefter 79 kr/mån.</p>
     <p>Under tiden skriver vi på bloggen om hur omdömena byggs och vad vi hittar: <a href="${SITE_URL}/blog/">Klokt blogg</a></p>
     <p>Klokt är betalt från dag ett — det är vår garanti för att vi aldrig säljer dina data.</p>
     <p style="font-size:12px;color:#666">Vill du inte ha mejl från oss? <a href="${unsubscribeUrl}">Avanmäl dig här</a>.</p>

@@ -7,7 +7,7 @@ Phase 0 — Validate (months 0–3)
 
 ## Phase gate (from ROADMAP.md)
 - [ ] ≥500 waitlist signups
-- [ ] ≥5% fake-paywall acceptance at 59 kr/mo
+- [ ] ≥5% fake-paywall acceptance at 79 kr/mo
 - [ ] Ethics (not just climate) resonates in ≥20 interviews
 - [ ] 25 Swedish brands hand-researched (pressure-tests data model)
 - [ ] Aggregator sandbox working on own accounts (descriptor quality assessed)
@@ -54,6 +54,7 @@ plus Track B items 8-9 (interview script, book 5).
 | 2026-12-19 | Channels confirmed: Instagram primary, Reddit secondary (Svenskarna och internet 2026: Instagram #1 daily use; Reddit in long-term growth) | Data-backed channel choice | Active |
 | 2026-12-18 | No freemium — Klokt is paid from day one: 59 kr/mo, first 3 months free as the founding offer. Paywall gate now measures whole-app acceptance at 59 kr/mo | Transparency: a paid app is the guarantee we never sell data. Supersedes the freemium hypothesis above; price stays 59 kr/mo for now, to be revisited after research | Active |
 | 2026-12-18 | Welcome email automated via Supabase Edge Function + Brevo (EU), one-click unsubscribe flagging the waitlist row; bulk sends must filter unsubscribed = false | Users expect a signup confirmation; GDPR-clean opt-out without extra infrastructure | Active |
+| 2026-12-18 | Founding price set to 79 kr/mo (was 59 kr/mo); first 3 months still free. Gate now measures whole-app acceptance at 79 kr/mo | Supersedes the 2026-12-18 no-freemium row's interim 59 kr/mo; price remains under review pending willingness-to-pay research | Active |
 
 ## Open questions
 - Swedish willingness to pay (Phase 0 test answers)

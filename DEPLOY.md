@@ -128,7 +128,7 @@ YOUR-DOMAIN {
 
 ## Measuring the Phase 0 gate
 
-Gate (ROADMAP.md): ≥500 waitlist signups AND ≥5% fake-paywall acceptance at 59 kr/mo.
+Gate (ROADMAP.md): ≥500 waitlist signups AND ≥5% fake-paywall acceptance at 79 kr/mo.
 
 The landing page shows a live progress bar toward the 500-signup gate. On the
 Supabase path it reads from the `gate_progress()` function in

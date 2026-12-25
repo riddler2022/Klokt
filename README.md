@@ -6,7 +6,7 @@ A budgeting app for the Swedish market (then Nordics/EU), built GDPR-first. Full
 - `site/` — static, mobile-first, PWA-friendly. All user-facing strings live in
   `site/locales/en.json` (source of truth) and `site/locales/sv.json` (human-edited,
   per GLOSSARY.md). Flow: hero → waitlist signup (email + GDPR consent) →
-  distinct fake-paywall step at 59 kr/month, with shown/accepted/abandoned
+  distinct fake-paywall step at 79 kr/month, with shown/accepted/abandoned
   tracked separately.
 - `backend/` — optional self-hosted zero-dependency Node API for waitlist +
   paywall events, plus an auth-gated `/api/metrics` endpoint for the Phase 0 gate.
