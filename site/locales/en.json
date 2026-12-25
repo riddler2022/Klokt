@@ -82,8 +82,8 @@
     "badge": "Founding offer",
     "title": "Klokt Premium",
     "lead": "Klokt is a paid app from day one — one subscription, everything included:",
-    "price": "59 kr/month",
-    "priceNote": "Your first 3 months are free as a founding member. Then 59 kr/month. Cancel anytime.",
+    "price": "79 kr/month",
+    "priceNote": "Your first 3 months are free as a founding member. Then 79 kr/month. Cancel anytime.",
     "benefits": [
       "Full budgeting: accounts, categories, budgets, subscriptions and goals",
       "Ethics ratings for the companies you buy from, with sources",
@@ -91,14 +91,14 @@
       "Better-alternative suggestions where you actually shop",
       "Early access to new features — and a vote on what gets built"
     ],
-    "accept": "Yes — 3 months free, then 59 kr/month",
+    "accept": "Yes — 3 months free, then 79 kr/month",
     "decline": "No thanks, the waitlist is enough for me",
     "processing": "One moment…",
     "errorNetwork": "Could not reach the server, but your waitlist spot is safe."
   },
   "accepted": {
     "title": "Thank you — that answer matters",
-    "text": "This was a price test, and you will not be charged. You just told us that a paid, privacy-first Klokt at 59 kr/month is worth it. When we launch, you start with three months free — after that it is 59 kr/month. Klokt being paid from day one is our guarantee that we will never sell your data."
+    "text": "This was a price test, and you will not be charged. You just told us that a paid, privacy-first Klokt at 79 kr/month is worth it. When we launch, you start with three months free — after that it is 79 kr/month. Klokt being paid from day one is our guarantee that we will never sell your data."
   },
   "status": {
     "title": "How far we've come",
