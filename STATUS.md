@@ -1,6 +1,6 @@
 # STATUS
 
-_Last updated: 2026-12-19 (by Vibe, routing session 3)_
+_Last updated: 2026-12-25 (by Vibe, routing session 4)_
 
 ## Current phase
 Phase 0 — Validate (months 0–3)
@@ -17,6 +17,11 @@ Landing page live at https://riddler2022.github.io/Klokt/ (GitHub Pages).
 Funnel verified end to end: waitlist signups and fake-paywall accept/decline
 stored separately in Supabase (EU); Swedish version visible; own-email test passed.
 Bottleneck moved from build to acquisition: funnel exists, no traffic yet.
+
+## Phase task breakdown
+Full per-phase task lists with "done when" criteria generated 2026-12-25 (this session).
+Current focus: Phase 0 Track A items 1, 3, 5 (page copy fix, first post, network push)
+plus Track B items 8-9 (interview script, book 5).
 
 ## Blockers
 - None technical. Need top-of-funnel: content channel + personal-network push.
