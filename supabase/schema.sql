@@ -7,6 +7,7 @@ create table public.waitlist (
   ),
   locale text not null default 'sv' check (locale in ('sv', 'en')),
   consent boolean not null check (consent = true),
+  unsubscribed boolean not null default false,
   created_at timestamptz not null default now()
 );
 
@@ -49,3 +50,5 @@ as $$
 $$;
 
 grant execute on function public.gate_progress() to anon;
+
+alter table public.waitlist add column if not exists unsubscribed boolean not null default false;

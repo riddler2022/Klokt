@@ -13,7 +13,7 @@ const SIGNUP_ERROR_KEYS = {
 };
 
 function showView(name) {
-  ["hero", "paywall", "accepted", "abandoned", "returning"].forEach((view) => {
+  ["hero", "paywall", "accepted", "abandoned"].forEach((view) => {
     document.getElementById(`view-${view}`).hidden = view !== name;
   });
   window.scrollTo({ top: 0, behavior: "instant" in window ? "instant" : "auto" });
@@ -130,7 +130,8 @@ function restoreSession() {
   } catch (err) {}
   if (token) {
     state.token = token;
-    showView("returning");
+    document.getElementById("signup-form").hidden = true;
+    document.getElementById("signup-done").hidden = false;
     return true;
   }
   return false;
@@ -158,9 +159,8 @@ async function initApp() {
   document.getElementById("paywall-decline").addEventListener("click", () => handlePaywallChoice(false));
 
   await initI18n();
-  if (!restoreSession()) {
-    loadGateProgress();
-  }
+  restoreSession();
+  loadGateProgress();
 
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
     try {

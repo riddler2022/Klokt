@@ -23,6 +23,7 @@
     "consent": "Jag godkänner att Klokt lagrar min e-postadress för att kontakta mig inför lanseringen och skicka mig nyhetsbrev. Lagras i EU, används till inget annat, lätt att avanmäla.",
     "submit": "Gå med i väntelistan",
     "submitting": "Registrerar…",
+    "doneNotice": "Du är med i väntelistan — vi hör av oss inför lanseringen. Founding-erbjudandet ligger i din inkorg.",
     "errorEmail": "Ange en giltig e-postadress.",
     "errorConsent": "Vi behöver ditt samtycke för att lagra din e-postadress.",
     "errorTaken": "Den e-postadressen står redan i väntelistan.",
@@ -98,10 +99,6 @@
   "accepted": {
     "title": "Tack — det svaret betyder något",
     "text": "Det här var ett pristest, och du kommer inte debiteras. Du sa just till oss att en betald, integritetsförst Klokt för 59 kr/mån är värd det. Vid lanseringen börjar du med tre månader gratis — därefter är det 59 kr/mån. Att Klokt är betalt från dag ett är vår garanti för att vi aldrig säljer dina data."
-  },
-  "returning": {
-    "title": "Du är med i väntelistan",
-    "text": "Tack för att du gick med — vi hör av oss inför lanseringen. Founding-erbjudandet ligger kvar i din inkorg om du vill fundera."
   },
   "status": {
     "title": "Hur långt vi har kommit",
