@@ -35,6 +35,7 @@ create policy "anon can record paywall events"
 grant insert on public.waitlist to anon;
 grant insert on public.paywall_events to anon;
 grant usage on sequence public.paywall_events_id_seq to anon;
+grant select, update on public.waitlist to service_role;
 
 create or replace function public.gate_progress()
 returns json

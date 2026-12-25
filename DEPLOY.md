@@ -198,7 +198,8 @@ up — the site only writes to Supabase.
 
 How unsubscribing works: every welcome email links to the `unsubscribe`
 function with the row's anonymous token; it flags `unsubscribed = true` via the
-service role (bypasses RLS — the anon role still cannot touch the table) and
+service role (the `service_role` grant in `supabase/schema.sql` — new projects
+give Edge Functions' role no default table privileges, just like `anon`) and
 shows a bilingual confirmation page. **Before any bulk email is ever sent, it
 must filter `unsubscribed = false`** — Phase 0 only sends the triggered welcome
 email, so this is a rule for the future. GDPR deletion requests: delete the row
