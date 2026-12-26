@@ -5,11 +5,13 @@ Phases, gates, and cash costs. Full rationale: see feasibility report canvas.
 ## Phase 0 — Validate (months 0–3) | <€500
 Scope: landing page, waitlist, 25 interviews, fake-door price test, weekly
 content, 25-brand hand-research, aggregator sandbox on own accounts, DPIA scoping.
+Model: paid from day one at 79 kr/month; first 3 months free (founding offer).
+Fake-door price test runs at 79 kr/mo.
 GATE: ≥500 waitlist AND ≥5% fake-paywall acceptance AND ethics framing validated.
 
 ## Phase 1 — MVP (months 3–9) | €5–10k
 Scope: Sweden, 3–5 banks via aggregator, budgeting core + top-300-brand ethics
-layer, freemium, DPIA completed before launch.
+layer, paid-only subscription (79 kr/mo, no freemium), DPIA completed before launch.
 GATE: ≥30% of waitlist connects a bank; D30 retention ≥25%; first paying users.
 
 ## Phase 2 — Sweden scale (months 9–18) | €10–20k
