@@ -1,9 +1,13 @@
 # STATUS
 
-_Last updated: 2026-12-25 (by Vibe, routing session 4)_
+_Last updated: 2026-12-26 (by Vibe, routing session 5)_
 
 ## Current phase
 Phase 0 — Validate (months 0–3)
+
+## Pricing (current)
+Initial price 79 kr/month; first 3 months free (founding offer). All docs aligned.
+Historical 59 kr/mo references in the decisions log are kept as history.
 
 ## Phase gate (from ROADMAP.md)
 - [ ] ≥500 waitlist signups
