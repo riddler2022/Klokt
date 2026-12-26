@@ -83,7 +83,7 @@
     "title": "Klokt Premium",
     "lead": "Klokt är en betalapp från dag ett — en prenumeration, allt ingår:",
     "price": "79 kr/mån",
-    "priceNote": "Dina första 3 månader är gratis som founding-medlem. Därefter 79 kr/mån. Säg upp när som helst.",
+    "priceNote": "Founding-medlemmar låser priset till 79 kr/mån så länge prenumerationen pågår. Dina första 3 månader är gratis. Säg upp när som helst.",
     "benefits": [
       "Full privatekonomi: konton, kategorier, budgetar, prenumerationer och mål",
       "Omdömen om företagen du handlar hos, med källor",
@@ -98,7 +98,7 @@
   },
   "accepted": {
     "title": "Tack — det svaret betyder något",
-    "text": "Det här var ett pristest, och du kommer inte debiteras. Du sa just till oss att en betald, integritetsförst Klokt för 79 kr/mån är värd det. Vid lanseringen börjar du med tre månader gratis — därefter är det 79 kr/mån. Att Klokt är betalt från dag ett är vår garanti för att vi aldrig säljer dina data."
+    "text": "Det här var ett pristest, och du kommer inte debiteras. Du sa just till oss att en betald, integritetsförst Klokt för 79 kr/mån är värd det. Vid lanseringen börjar du med tre månader gratis — därefter är det 79 kr/mån, låst som ditt founding-pris. Att Klokt är betalt från dag ett är vår garanti för att vi aldrig säljer dina data."
   },
   "status": {
     "title": "Hur långt vi har kommit",
