@@ -59,7 +59,7 @@ plus Track B items 8-9 (interview script, book 5).
 | 2026-12-18 | No freemium — Klokt is paid from day one: 59 kr/mo, first 3 months free as the founding offer. Paywall gate now measures whole-app acceptance at 59 kr/mo | Transparency: a paid app is the guarantee we never sell data. Supersedes the freemium hypothesis above; price stays 59 kr/mo for now, to be revisited after research | Active |
 | 2026-12-18 | Welcome email automated via Supabase Edge Function + Brevo (EU), one-click unsubscribe flagging the waitlist row; bulk sends must filter unsubscribed = false | Users expect a signup confirmation; GDPR-clean opt-out without extra infrastructure | Active |
 | 2026-12-18 | Founding price set to 79 kr/mo (was 59 kr/mo); first 3 months still free. Gate now measures whole-app acceptance at 79 kr/mo | Supersedes the 2026-12-18 no-freemium row's interim 59 kr/mo; price remains under review pending willingness-to-pay research | Active |
-| 2026-12-26 | Final pricing locked: 79 kr/mo paid-only, first 3 months free. Early adopters grandfathered — founding price holds while their subscription stays active | Supersedes the 2026-12-18 stance of no lifetime lock; grandfathering makes the founding offer concrete for the fake-paywall test | Active |
+| 2026-12-26 | Final pricing locked: 79 kr/mo paid-only, first 3 months free. User-facing copy states the price only — no lock promises, no future-price messaging | Keeps copy honest and simple; pricing decisions stay internal (STATUS) rather than in marketing promises | Active |
 
 ## Open questions
 - Swedish willingness to pay (Phase 0 test answers)
